@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>충청탑 판매점 주문센터</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="충청탑 판매점 주문센터">
+<meta property="og:description" content="판매점 전용 주문서예요. 누르면 바로 주문할 수 있어요.">
+<meta property="og:image" content="https://cct8710.github.io/order/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="robots" content="noindex">
+<style>
+body{margin:0;font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:#f3f5f9;display:flex;align-items:center;justify-content:center;min-height:100vh}
+.c{text-align:center;color:#1f4e99}.c b{font-size:20px}.c p{color:#667;font-size:14px}
+a{display:inline-block;margin-top:14px;background:#1f4e99;color:#fff;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:600}
+</style>
+</head>
+<body>
+<div class="c"><b>충청탑 판매점 주문센터</b><p>주문서를 여는 중이에요…</p><a id="go" href="#">주문서 열기</a></div>
+<script>
+(function () {
+  var APP = 'https://script.google.com/macros/s/AKfycbwaRGZOtaTjVFhYtyJKN-DCDnRNL112AET-pGEyV1S-2DLArZNLjRvzYQrXu_TkuebJIg/exec';
+  var k = new URLSearchParams(location.search).get('k') || '';
+  var url = APP + (k ? '?k=' + encodeURIComponent(k) : '');
+  document.getElementById('go').href = url;
+  location.replace(url);
+})();
+</script>
+</body>
+</html>
